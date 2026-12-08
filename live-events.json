@@ -1,46 +1,12 @@
 {
   "version": 1,
   "window": {
-    "startUtc": "2026-12-08T17:00:08Z",
-    "endUtc": "2026-12-08T21:00:08Z"
+    "startUtc": "2026-12-08T17:30:32Z",
+    "endUtc": "2026-12-08T21:30:32Z"
   },
-  "updatedAtUtc": "2026-12-08T17:01:01Z",
-  "feedRevision": "prompt-g-20261208T170101Z",
+  "updatedAtUtc": "2026-12-08T17:31:38Z",
+  "feedRevision": "prompt-g-20261208T173138Z",
   "events": [
-    {
-      "id": "annapolis-aimee-yogalates-20145309",
-      "title": "Yogalates with Aimee Seal",
-      "organizer": "Annapolis Recreation and Parks",
-      "category": "Yoga / Pilates",
-      "startUtc": "2026-12-08T16:15:00Z",
-      "endUtc": "2026-12-08T17:15:00Z",
-      "sourceUrl": "https://annapolisrecreation.punchpass.com/classes/20145309",
-      "checkedAtUtc": "2026-12-08T12:31:36Z",
-      "platform": "Zoom",
-      "verification": "verified",
-      "route": "direct",
-      "costType": "unknown",
-      "accessNotes": "11:15–12:15 EST. Women-led hybrid yoga and Pilates for new and experienced students. The provider posts the Zoom room on the class page; an online fee is not stated.",
-      "joinUrl": "https://us02web.zoom.us/j/83752854357?pwd=RVRlUVpJNlNMemgwNXM4ZjhrSmxMUT09",
-      "publicRoom": true
-    },
-    {
-      "id": "friedtech-ai-readiness-20261208",
-      "title": "Cybersecurity: Your AI Blind Spot",
-      "organizer": "friEdTech",
-      "category": "Education / defensive cybersecurity",
-      "startUtc": "2026-12-08T16:30:00Z",
-      "endUtc": "2026-12-08T17:30:00Z",
-      "sourceUrl": "https://www.k12webinars.com/webinars/cybersecurity-your-ai-blind-spot",
-      "checkedAtUtc": "2026-12-08T12:31:36Z",
-      "platform": "Zoom",
-      "verification": "verified",
-      "route": "registration",
-      "registrationUrl": "https://fried-tech.zoom.us/webinar/register/WN_Ds38uiw_Sua-NOy0Us3WIQ",
-      "registrationState": "unknown",
-      "costType": "unknown",
-      "accessNotes": "11:30–12:30 EST. School-district incident-response lessons, defensive readiness, and a Q&A for educators and administrators. Public Zoom registration; fee not stated."
-    },
     {
       "id": "spirit4yoga-bianca-32428690",
       "title": "Online Yoga with Bianca Werner",
@@ -647,6 +613,23 @@
       "accessNotes": "15:15–16:15 EST in Ohio. Collaborative Zoom session for teachers of English learners. The host posts the room publicly and asks participants to register via the event page."
     },
     {
+      "id": "ean-civic-values-refresh-20261208",
+      "title": "Connect & Refresh with the Civic Values & Culture Team",
+      "organizer": "Elders Action Network",
+      "category": "Community discussion",
+      "startUtc": "2026-12-08T20:30:00Z",
+      "endUtc": "2026-12-08T22:00:00Z",
+      "sourceUrl": "https://eldersaction.squarespace.com/events/civic-values-and-culture-team-12-8-26",
+      "checkedAtUtc": "2026-12-08T17:31:38Z",
+      "platform": "Zoom",
+      "verification": "verified",
+      "route": "registration",
+      "registrationUrl": "https://us02web.zoom.us/meeting/register/wRWZRS4uRTyvMJHoVcFj0w",
+      "registrationState": "unknown",
+      "costType": "unknown",
+      "accessNotes": "12:30 PST / 15:30 EST. Community conversation open to guests. Organizer body lists 90 minutes, though the calendar header reserves 60. Public Zoom form emails a personal join link."
+    },
+    {
       "id": "meetup-joyce-content-317502479",
       "title": "Create More and Better Content on Social Media",
       "organizer": "Simplify Your Social Media Meetup",
@@ -661,6 +644,23 @@
       "registrationState": "unknown",
       "costType": "unknown",
       "accessNotes": "13:30 MST. Lori Dubois shares batching and repurposing techniques. RSVP on Meetup to see the Zoom link; host requests arriving five minutes early."
+    },
+    {
+      "id": "csun-regional-center-services-20261208",
+      "title": "Your Guide to Accessing Regional Center Services",
+      "organizer": "California State University, Northridge / Family Focus Resource Center",
+      "category": "Community workshop",
+      "startUtc": "2026-12-08T20:30:00Z",
+      "endUtc": "2026-12-08T21:30:00Z",
+      "sourceUrl": "https://news.csun.edu/event/your-guide-to-workshop-series/2026-12-08/",
+      "checkedAtUtc": "2026-12-08T17:31:38Z",
+      "platform": "Zoom",
+      "verification": "verified",
+      "route": "registration",
+      "registrationUrl": "https://csun.zoom.us/meeting/register/hTKT7ePpTUqgRq-FWmBviQ",
+      "registrationState": "unknown",
+      "costType": "unknown",
+      "accessNotes": "12:30–13:30 PST on the dated event card. A general series note says noon; check the Zoom confirmation. Focus is on California regional-center services."
     },
     {
       "id": "pilates-nosara-page-21195454",
@@ -679,6 +679,23 @@
       "costType": "paid",
       "accessNotes": "14:30–15:30 CST (Costa Rica). Women-led virtual reformer class; separate slot from the 13:30 class. Equipment and Punchpass booking required.",
       "price": "US$25 Zoom reformer drop-in"
+    },
+    {
+      "id": "daa-drop-in-20261208",
+      "title": "Drop In with DAA",
+      "organizer": "Dementia Action Alliance",
+      "category": "Community / support",
+      "startUtc": "2026-12-08T21:00:00Z",
+      "endUtc": "2026-12-08T22:00:00Z",
+      "sourceUrl": "https://daanow.org/events/2026-12-08/",
+      "checkedAtUtc": "2026-12-08T17:31:38Z",
+      "platform": "Zoom",
+      "verification": "verified",
+      "route": "registration",
+      "registrationUrl": "https://daanow.org/virtual-discussions/",
+      "registrationState": "unknown",
+      "costType": "unknown",
+      "accessNotes": "16:00–17:00 EST. Online support discussion focused on living with dementia. First-time participants register through the program site."
     },
     {
       "id": "landmark-dyslexia-literacy-20261208",
@@ -713,6 +730,23 @@
       "registrationState": "unknown",
       "costType": "unknown",
       "accessNotes": "16:00–17:00 EST. Live educational webinar with Dr. Megan Lowe. Register through the organizer's public Zoom form."
+    },
+    {
+      "id": "nextech-gemini-20261208",
+      "title": "Vibe Coding with Gemini for Educators",
+      "organizer": "Nextech",
+      "category": "Technology workshop",
+      "startUtc": "2026-12-08T21:00:00Z",
+      "endUtc": "2026-12-08T23:00:00Z",
+      "sourceUrl": "https://nextech.org/educators/teacher-education/events/",
+      "checkedAtUtc": "2026-12-08T17:31:38Z",
+      "platform": "Zoom",
+      "verification": "verified",
+      "route": "registration",
+      "registrationUrl": "https://us02web.zoom.us/meeting/register/7Xwvb7guS4C_w788UVGM0A",
+      "registrationState": "unknown",
+      "costType": "free",
+      "accessNotes": "16:00–18:00 EST. Free interactive Zoom workshop on making classroom activities with Gemini. Designed for K–12 educators."
     },
     {
       "id": "lasp-clean-slate-20261208",
@@ -796,34 +830,6 @@
       "warning": "11:00–14:00 EST. US$195, designed for corrections professionals; the organizer mentions a form and emailed Zoom link, but same-day registration cannot be verified.",
       "costType": "paid",
       "price": "US$195"
-    },
-    {
-      "id": "plainview-bethpage-vinyasa-karin-89530",
-      "title": "Beginner Vinyasa Flow with Karin Fuscaldo",
-      "organizer": "Plainview–Old Bethpage Public Library",
-      "category": "Yoga",
-      "startUtc": "2026-12-08T16:30:00Z",
-      "endUtc": "2026-12-08T17:30:00Z",
-      "sourceUrl": "https://poblib.librarycalendar.com/event/beginner-vinyasa-flow-yoga-exercise-classes-zoom-89530",
-      "checkedAtUtc": "2026-12-08T13:31:29Z",
-      "platform": "Zoom",
-      "verification": "needs-verification",
-      "route": "unresolved",
-      "warning": "11:30–12:30 EST. Series registration; local cardholders can register, nonresidents start on a waitlist. Same-day access is not confirmed."
-    },
-    {
-      "id": "circleofcare-fran-lowimpact-20261208",
-      "title": "Low Impact Exercise with Fran",
-      "organizer": "Circle of Care",
-      "category": "Fitness",
-      "startUtc": "2026-12-08T16:45:00Z",
-      "endUtc": "2026-12-08T17:30:00Z",
-      "sourceUrl": "https://circleofcare.com/events/low-impact-exercise-with-fran/2026-12-08/",
-      "checkedAtUtc": "2026-12-08T13:31:29Z",
-      "platform": "Zoom",
-      "verification": "needs-verification",
-      "route": "unresolved",
-      "warning": "11:45–12:30 EST. Zoom password follows registration. Instructor details and eligibility are not verified."
     },
     {
       "id": "mbs-adaptive-yoga-bethany-20261208",
@@ -1182,6 +1188,22 @@
       "price": "US$50 general, as listed by Tovera"
     },
     {
+      "id": "idrs-roxanne-tending-the-fire-20261208",
+      "title": "Tending the Fire Within: Wellness Practices for Native Entrepreneurs",
+      "organizer": "IDRS / NativeBiz",
+      "category": "Wellness workshop",
+      "startUtc": "2026-12-08T20:00:00Z",
+      "endUtc": "2026-12-08T21:30:00Z",
+      "sourceUrl": "https://www.nativebiz.org/event/tending-the-fire-within-wellness-practices-for-native-entrepreneurs-3/",
+      "checkedAtUtc": "2026-12-08T17:31:38Z",
+      "platform": "Zoom",
+      "verification": "needs-verification",
+      "route": "unresolved",
+      "warning": "Public Zoom registration is listed; participation outside the stated audience is not confirmed.",
+      "costType": "unknown",
+      "accessNotes": "12:00–13:30 PST. Roxanne Best leads breathwork, movement, reflection and storytelling; the program is designed for Native entrepreneurs."
+    },
+    {
       "id": "npi-tribal-cultural-monitors-20261208",
       "title": "Tribal Cultural Monitors: An Introduction",
       "organizer": "National Preservation Institute",
@@ -1213,6 +1235,22 @@
       "warning": "Generic Warrior Workshops registration link; eligibility and mid-series registration not confirmed.",
       "costType": "unknown",
       "accessNotes": "12:10–13:00 PST. Live Zoom yoga, breathwork and meditation in a six-week support series."
+    },
+    {
+      "id": "cse-blue-lotus-yoga-study-20261208",
+      "title": "Blue Lotus Center Online Yoga Study Group",
+      "organizer": "Center for Spiritual Enlightenment",
+      "category": "Yoga philosophy",
+      "startUtc": "2026-12-08T21:00:00Z",
+      "endUtc": "2026-12-08T22:00:00Z",
+      "sourceUrl": "https://www.csecenter.org/Events/Event-List?ForDate=2026-12-06",
+      "checkedAtUtc": "2026-12-08T17:31:38Z",
+      "platform": "Zoom",
+      "verification": "needs-verification",
+      "route": "unresolved",
+      "warning": "Dated schedule calls it Yoga Sutras; linked registration page says Bhagavad Gita. Confirm topic and access after sign-in.",
+      "costType": "donation",
+      "accessNotes": "13:00–14:00 PST. Tuesday study group, donation-based; login required for registration."
     },
     {
       "id": "amplify-science-real-20261208",
@@ -16897,6 +16935,76 @@
       "costType": "free",
       "excluded": true,
       "archivedFromRun": "prompt-g-20261208T163013Z"
+    },
+    {
+      "id": "annapolis-aimee-yogalates-20145309",
+      "title": "Yogalates with Aimee Seal",
+      "organizer": "Annapolis Recreation and Parks",
+      "category": "Yoga / Pilates",
+      "startUtc": "2026-12-08T16:15:00Z",
+      "endUtc": "2026-12-08T17:15:00Z",
+      "sourceUrl": "https://annapolisrecreation.punchpass.com/classes/20145309",
+      "checkedAtUtc": "2026-12-08T12:31:36Z",
+      "platform": "Zoom",
+      "verification": "verified",
+      "route": "direct",
+      "costType": "unknown",
+      "accessNotes": "11:15–12:15 EST. Women-led hybrid yoga and Pilates for new and experienced students. The provider posts the Zoom room on the class page; an online fee is not stated.",
+      "joinUrl": "https://us02web.zoom.us/j/83752854357?pwd=RVRlUVpJNlNMemgwNXM4ZjhrSmxMUT09",
+      "publicRoom": true,
+      "excluded": true,
+      "archivedFromRun": "prompt-g-20261208T170101Z"
+    },
+    {
+      "id": "friedtech-ai-readiness-20261208",
+      "title": "Cybersecurity: Your AI Blind Spot",
+      "organizer": "friEdTech",
+      "category": "Education / defensive cybersecurity",
+      "startUtc": "2026-12-08T16:30:00Z",
+      "endUtc": "2026-12-08T17:30:00Z",
+      "sourceUrl": "https://www.k12webinars.com/webinars/cybersecurity-your-ai-blind-spot",
+      "checkedAtUtc": "2026-12-08T12:31:36Z",
+      "platform": "Zoom",
+      "verification": "verified",
+      "route": "registration",
+      "registrationUrl": "https://fried-tech.zoom.us/webinar/register/WN_Ds38uiw_Sua-NOy0Us3WIQ",
+      "registrationState": "unknown",
+      "costType": "unknown",
+      "accessNotes": "11:30–12:30 EST. School-district incident-response lessons, defensive readiness, and a Q&A for educators and administrators. Public Zoom registration; fee not stated.",
+      "excluded": true,
+      "archivedFromRun": "prompt-g-20261208T170101Z"
+    },
+    {
+      "id": "plainview-bethpage-vinyasa-karin-89530",
+      "title": "Beginner Vinyasa Flow with Karin Fuscaldo",
+      "organizer": "Plainview–Old Bethpage Public Library",
+      "category": "Yoga",
+      "startUtc": "2026-12-08T16:30:00Z",
+      "endUtc": "2026-12-08T17:30:00Z",
+      "sourceUrl": "https://poblib.librarycalendar.com/event/beginner-vinyasa-flow-yoga-exercise-classes-zoom-89530",
+      "checkedAtUtc": "2026-12-08T13:31:29Z",
+      "platform": "Zoom",
+      "verification": "needs-verification",
+      "route": "unresolved",
+      "warning": "11:30–12:30 EST. Series registration; local cardholders can register, nonresidents start on a waitlist. Same-day access is not confirmed.",
+      "excluded": true,
+      "archivedFromRun": "prompt-g-20261208T170101Z"
+    },
+    {
+      "id": "circleofcare-fran-lowimpact-20261208",
+      "title": "Low Impact Exercise with Fran",
+      "organizer": "Circle of Care",
+      "category": "Fitness",
+      "startUtc": "2026-12-08T16:45:00Z",
+      "endUtc": "2026-12-08T17:30:00Z",
+      "sourceUrl": "https://circleofcare.com/events/low-impact-exercise-with-fran/2026-12-08/",
+      "checkedAtUtc": "2026-12-08T13:31:29Z",
+      "platform": "Zoom",
+      "verification": "needs-verification",
+      "route": "unresolved",
+      "warning": "11:45–12:30 EST. Zoom password follows registration. Instructor details and eligibility are not verified.",
+      "excluded": true,
+      "archivedFromRun": "prompt-g-20261208T170101Z"
     }
   ]
 }
