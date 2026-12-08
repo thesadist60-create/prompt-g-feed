@@ -1,11 +1,11 @@
 {
   "version": 1,
   "window": {
-    "startUtc": "2026-12-08T14:01:25Z",
-    "endUtc": "2026-12-08T18:01:25Z"
+    "startUtc": "2026-12-08T14:30:10Z",
+    "endUtc": "2026-12-08T18:30:10Z"
   },
-  "updatedAtUtc": "2026-12-08T14:02:51Z",
-  "feedRevision": "2026-12-08-193125-ist-rolling",
+  "updatedAtUtc": "2026-12-08T14:31:12Z",
+  "feedRevision": "2026-12-08-200010-ist-rolling",
   "events": [
     {
       "id": "lms-machine-learning-colloquium-20261208",
@@ -490,6 +490,23 @@
       "publicRoom": true
     },
     {
+      "id": "cidny-winter-lunch-learn-20261208",
+      "title": "Winter Climate Lunch & Learn",
+      "organizer": "CIDNY / Bronx Independent Living Services",
+      "category": "Community / accessibility",
+      "startUtc": "2026-12-08T17:00:00Z",
+      "endUtc": "2026-12-08T18:30:00Z",
+      "sourceUrl": "https://www.cidny.org/calendar/",
+      "checkedAtUtc": "2026-12-08T14:31:12Z",
+      "platform": "Zoom",
+      "verification": "verified",
+      "route": "registration",
+      "registrationUrl": "https://us06web.zoom.us/meeting/register/l4tcGnUwS8O2rn-tsni2fg#/registration",
+      "registrationState": "unknown",
+      "costType": "unknown",
+      "accessNotes": "12:00–13:30 EST. Community workshop on winter weather, household costs and accessibility resources; register for Zoom. No fee posted."
+    },
+    {
       "id": "seattle-dance-jackie-20147408",
       "title": "BootyBarre (Livestream) with Jackie",
       "organizer": "Seattle Dance Fitness",
@@ -610,6 +627,57 @@
       "registrationState": "unknown",
       "costType": "unknown",
       "accessNotes": "13:00–15:00 EST. Interactive Zoom training for prevention practitioners; a working microphone and camera are expected. No fee shown."
+    },
+    {
+      "id": "empower-connect-networking-2005224331956",
+      "title": "Empower & Connect: Virtual Networking for Entrepreneurs",
+      "organizer": "ALL Things-Enterprise",
+      "category": "Business networking",
+      "startUtc": "2026-12-08T18:30:00Z",
+      "endUtc": "2026-12-08T20:30:00Z",
+      "sourceUrl": "https://www.eventbrite.com/e/dec-8th-empower-connect-virtual-networking-for-entrepreneurs-tickets-2005224331956",
+      "checkedAtUtc": "2026-12-08T14:31:12Z",
+      "platform": "Zoom",
+      "verification": "verified",
+      "route": "direct",
+      "costType": "unknown",
+      "accessNotes": "12:30–14:30 CST. Public online networking; the organizer posts a Zoom room on Eventbrite. Ticket price not verified.",
+      "joinUrl": "https://us06web.zoom.us/j/89655019183",
+      "publicRoom": true
+    },
+    {
+      "id": "endoyoga-jasmin-20261208",
+      "title": "ENDO YOGA: Talk and Gentle Practice with Jasmin Frankenstein",
+      "organizer": "Endometriosis Austria / Livija",
+      "category": "Yoga / wellness",
+      "startUtc": "2026-12-08T18:30:00Z",
+      "endUtc": "2026-12-08T20:00:00Z",
+      "sourceUrl": "https://endometriose-oesterreich.at/en/event/talk-with-practical-session-endoyoga-experience-feel-accept-let-go-on-8-december-2026/",
+      "checkedAtUtc": "2026-12-08T14:31:12Z",
+      "platform": "Zoom",
+      "verification": "verified",
+      "route": "registration",
+      "registrationUrl": "https://endometriose-oesterreich.at/en/event/talk-with-practical-session-endoyoga-experience-feel-accept-let-go-on-8-december-2026/",
+      "registrationState": "unknown",
+      "costType": "paid",
+      "accessNotes": "19:30–21:00 CET. Women-led session in German tailored to people with endometriosis or menstrual discomfort. Beginners welcome; register on the organizer’s page. The booking form indicates payment; price not shown."
+    },
+    {
+      "id": "oakland-acocap-20261208",
+      "title": "Oakland Community Action Partnership Special Executive Committee",
+      "organizer": "City of Oakland",
+      "category": "Public meeting",
+      "startUtc": "2026-12-08T18:30:00Z",
+      "endUtc": "2026-12-08T19:30:00Z",
+      "sourceUrl": "https://www.oaklandca.gov/files/assets/city/v/1/public-meetings/alameda-county-oakland-community-action-partnership/2026/agenda-for-special-executive-committee-12.08.26-final.pdf",
+      "checkedAtUtc": "2026-12-08T14:31:12Z",
+      "platform": "Zoom",
+      "verification": "verified",
+      "route": "registration",
+      "registrationUrl": "https://oaklandca.zoom.us/webinar/register/WN_PIbdzl0ATJSt3kBhj21BZg",
+      "registrationState": "unknown",
+      "costType": "free",
+      "accessNotes": "10:30–11:30 PST. Official public meeting; use the posted Zoom webinar form for remote access."
     }
   ],
   "unverified": [
@@ -626,39 +694,6 @@
       "verification": "needs-verification",
       "route": "unresolved",
       "warning": "09:30–17:00 GMT, multi-day Zoom course. Cohort admission and booking availability are not confirmed; published rates vary by eligibility."
-    },
-    {
-      "id": "xora-learners-20261208",
-      "title": "Second XORA Dialogue: The Learners’ Perspective I",
-      "organizer": "XORA",
-      "category": "Education",
-      "startUtc": "2026-12-08T13:00:00Z",
-      "endUtc": "2026-12-08T14:30:00Z",
-      "sourceUrl": "https://www.xoraeducation.eu/article/join-the-second-xora-dialogue-the-learners-perspective-i-8-dec-2026-43",
-      "checkedAtUtc": "2026-12-08T09:01:55Z",
-      "platform": "Zoom",
-      "verification": "needs-verification",
-      "route": "unresolved",
-      "warning": "Organizer confirms Zoom; registration deadline was December 4.",
-      "costType": "unknown",
-      "accessNotes": "Organizer confirms Zoom; registration deadline was December 4."
-    },
-    {
-      "id": "glastonbury-mat-pilates-20261208",
-      "title": "Morning Mat Pilates with Maggie Downie",
-      "organizer": "Glastonbury Parks & Recreation / Personal Euphoria",
-      "category": "Pilates",
-      "startUtc": "2026-12-08T13:30:00Z",
-      "endUtc": "2026-12-08T14:30:00Z",
-      "sourceUrl": "https://glastonburyct.myrec.com/info/activities/program_details.aspx?ProgramID=29963",
-      "checkedAtUtc": "2026-12-08T09:33:10Z",
-      "platform": "Zoom",
-      "verification": "needs-verification",
-      "route": "unresolved",
-      "warning": "Women-led; Zoom link is on the receipt. This is the last session of a multiday series; a same-day drop-in is not advertised and a waiver is required.",
-      "costType": "paid",
-      "price": "US$109 for the series",
-      "accessNotes": "Women-led; Zoom link is on the receipt. This is the last session of a multiday series; a same-day drop-in is not advertised and a waiver is required."
     },
     {
       "id": "waymaker-ai-for-business-20261208",
@@ -693,6 +728,22 @@
       "warning": "Free public Zoom workout for all fitness levels; instructor identity and women-led preference could not be independently verified.",
       "costType": "free",
       "accessNotes": "Free public Zoom workout for all fitness levels; instructor identity and women-led preference could not be independently verified."
+    },
+    {
+      "id": "eversports-nora-beginner-kundalini-uvv6r6n",
+      "title": "Beginner Kundalini Yoga on a Chair or Mat with Nora",
+      "organizer": "Kundalini Yoga & Gong mit Nora via Eversports",
+      "category": "Yoga",
+      "startUtc": "2026-12-08T14:30:00Z",
+      "endUtc": "2026-12-08T16:00:00Z",
+      "sourceUrl": "https://www.eversports.de/e/class/uvv6r6n",
+      "checkedAtUtc": "2026-12-08T14:31:12Z",
+      "platform": "Zoom assumed via Eversports",
+      "verification": "needs-verification",
+      "route": "unresolved",
+      "warning": "15:30–17:00 CET. Explicit livestream, platform not independently specified; session already underway when checked.",
+      "costType": "paid",
+      "price": "€13 trial or €18 single class"
     },
     {
       "id": "stillness-yoga-kaitlin-mobility-20261208",
@@ -1104,6 +1155,20 @@
       "warning": "19:00–20:40 CET. Women-only, live in German; CHF 37. Organizer instructs booking at least four hours ahead even though Eventfrog displays a later sales end; do not rely on same-day access.",
       "costType": "paid",
       "price": "CHF 37"
+    },
+    {
+      "id": "cfolc-mastermind-vc-pe-20261208",
+      "title": "Mastermind for VC/PE-Backed CFOs",
+      "organizer": "CFO Leadership Council",
+      "category": "Professional networking",
+      "startUtc": "2026-12-08T18:30:00Z",
+      "endUtc": "2026-12-08T19:30:00Z",
+      "sourceUrl": "https://cfoleadershipcouncil.com/calendar-event/mastermind-series-for-vc-pe-backed-cfos/",
+      "checkedAtUtc": "2026-12-08T14:31:12Z",
+      "platform": "Zoom",
+      "verification": "needs-verification",
+      "route": "unresolved",
+      "warning": "13:30–14:30 EST. Zoom session for Council members only; no public signup."
     }
   ],
   "archive": [
@@ -16005,6 +16070,43 @@
       "accessNotes": "Organizer confirms free Zoom; intended for midwives and health workers. Short registration link did not resolve during the check.",
       "excluded": true,
       "archivedFromRun": "2026-12-08-190008-ist-rolling"
+    },
+    {
+      "id": "xora-learners-20261208",
+      "title": "Second XORA Dialogue: The Learners’ Perspective I",
+      "organizer": "XORA",
+      "category": "Education",
+      "startUtc": "2026-12-08T13:00:00Z",
+      "endUtc": "2026-12-08T14:30:00Z",
+      "sourceUrl": "https://www.xoraeducation.eu/article/join-the-second-xora-dialogue-the-learners-perspective-i-8-dec-2026-43",
+      "checkedAtUtc": "2026-12-08T09:01:55Z",
+      "platform": "Zoom",
+      "verification": "needs-verification",
+      "route": "unresolved",
+      "warning": "Organizer confirms Zoom; registration deadline was December 4.",
+      "costType": "unknown",
+      "accessNotes": "Organizer confirms Zoom; registration deadline was December 4.",
+      "excluded": true,
+      "archivedFromRun": "2026-12-08-193125-ist-rolling"
+    },
+    {
+      "id": "glastonbury-mat-pilates-20261208",
+      "title": "Morning Mat Pilates with Maggie Downie",
+      "organizer": "Glastonbury Parks & Recreation / Personal Euphoria",
+      "category": "Pilates",
+      "startUtc": "2026-12-08T13:30:00Z",
+      "endUtc": "2026-12-08T14:30:00Z",
+      "sourceUrl": "https://glastonburyct.myrec.com/info/activities/program_details.aspx?ProgramID=29963",
+      "checkedAtUtc": "2026-12-08T09:33:10Z",
+      "platform": "Zoom",
+      "verification": "needs-verification",
+      "route": "unresolved",
+      "warning": "Women-led; Zoom link is on the receipt. This is the last session of a multiday series; a same-day drop-in is not advertised and a waiver is required.",
+      "costType": "paid",
+      "price": "US$109 for the series",
+      "accessNotes": "Women-led; Zoom link is on the receipt. This is the last session of a multiday series; a same-day drop-in is not advertised and a waiver is required.",
+      "excluded": true,
+      "archivedFromRun": "2026-12-08-193125-ist-rolling"
     }
   ]
 }
