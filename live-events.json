@@ -1,29 +1,12 @@
 {
   "version": 1,
   "window": {
-    "startUtc": "2026-12-09T03:00:28Z",
-    "endUtc": "2026-12-09T07:00:28Z"
+    "startUtc": "2026-12-09T03:30:36Z",
+    "endUtc": "2026-12-09T07:30:36Z"
   },
-  "updatedAtUtc": "2026-12-09T03:02:37Z",
-  "feedRevision": "2026-12-09T03:02:37Z",
+  "updatedAtUtc": "2026-12-09T03:32:42Z",
+  "feedRevision": "2026-12-09T03:32:42Z",
   "events": [
-    {
-      "id": "show-your-art-alison-creative-flow-20261208",
-      "title": "The Joy of Getting Lost in Art with Alison DeRiemer",
-      "organizer": "Show Your Art PNW / Happy Time Studio",
-      "category": "Art / workshop",
-      "startUtc": "2026-12-09T02:00:00Z",
-      "endUtc": "2026-12-09T03:30:00Z",
-      "sourceUrl": "https://showyourart.org/event/exploring-creative-flow/",
-      "checkedAtUtc": "2026-12-08T22:30:26Z",
-      "platform": "Zoom",
-      "verification": "verified",
-      "route": "registration",
-      "registrationUrl": "https://forms.gle/sRZzovRHhg7eYizu7",
-      "registrationState": "unknown",
-      "costType": "free",
-      "accessNotes": "18:00–19:30 PST based on the local Pacific Northwest organizer. Woman-led workshop; free RSVP required to get the Zoom link. Form's current availability could not be confirmed."
-    },
     {
       "id": "insightla-monastic-dukkha-20261209",
       "title": "All About Suffering: A Monastic Tour of Dukkha",
@@ -213,6 +196,23 @@
       "registrationState": "unknown"
     },
     {
+      "id": "ashtanga-yoga-room-online-mysore-31007870",
+      "title": "Online Mysore with Tina Rumenović",
+      "organizer": "Ashtanga Yoga Room Amsterdam",
+      "category": "Yoga",
+      "startUtc": "2026-12-09T05:30:00Z",
+      "endUtc": "2026-12-09T08:00:00Z",
+      "sourceUrl": "https://www.momoyoga.com/ashtanga-yoga-room-amsterdam/lesson/31007870/Online-Mysore",
+      "checkedAtUtc": "2026-12-09T03:32:42Z",
+      "platform": "Zoom",
+      "costType": "paid",
+      "accessNotes": "06:30–09:00 CET / 11:00–13:30 IST. €9 for a single online session. Women-led Zoom practice with guidance for people with an established Ashtanga practice; book via Momoyoga.",
+      "verification": "verified",
+      "route": "registration",
+      "registrationUrl": "https://www.momoyoga.com/ashtanga-yoga-room-amsterdam/lesson/31007870/Online-Mysore",
+      "registrationState": "unknown"
+    },
+    {
       "id": "aceba-circular-economy-smes-20261209",
       "title": "Circular Economy Business Support for Philippine SMEs",
       "organizer": "ACEBA / SWITCH-Asia",
@@ -330,23 +330,43 @@
       "route": "registration",
       "registrationUrl": "https://crossref.zoom.us/webinar/register/8917855003143/WN_VWOXL5DDRgepNnTgCKtfwQ",
       "registrationState": "unknown"
+    },
+    {
+      "id": "big-love-feel-good-flow-20261209",
+      "title": "Feel-Good Flow: Morning Yoga with Becki Marie",
+      "organizer": "Big Love Movement",
+      "category": "Yoga",
+      "startUtc": "2026-12-09T07:30:00Z",
+      "endUtc": "2026-12-09T08:30:00Z",
+      "sourceUrl": "https://www.biglovemovement.com/events/feel-good-flow-dec",
+      "checkedAtUtc": "2026-12-09T03:32:42Z",
+      "platform": "Zoom",
+      "costType": "paid",
+      "accessNotes": "07:30–08:30 GMT / 13:00–14:00 IST. Women-led gentle vinyasa and breathwork. £11 drop-in. The organizer confirms Zoom; existing members get the link in their members’ group.",
+      "verification": "verified",
+      "route": "registration",
+      "registrationUrl": "https://biglovemovement.myflodesk.com/feel-good-flow-wed/checkout",
+      "registrationState": "unknown"
+    },
+    {
+      "id": "cristina-davy-heartbreak-20261209",
+      "title": "From Heartbreak to Self-Trust with Cristina Davy",
+      "organizer": "Cristina Davy / Sydney Social Meetup",
+      "category": "Wellness / workshop",
+      "startUtc": "2026-12-09T07:30:00Z",
+      "endUtc": "2026-12-09T09:00:00Z",
+      "sourceUrl": "https://www.meetup.com/en-au/socialeventssydney/events/317495400/",
+      "checkedAtUtc": "2026-12-09T03:32:42Z",
+      "platform": "Zoom",
+      "costType": "unknown",
+      "accessNotes": "18:30–20:00 AEDT / 13:00–14:30 IST. Women-led live workshop; no fee shown on the exact Meetup listing. Organizer asks attendees to use Zoom registration, not Meetup RSVP.",
+      "verification": "verified",
+      "route": "registration",
+      "registrationUrl": "https://us02web.zoom.us/meeting/register/r3PzVzrNS6uE8eL2kFnt-A",
+      "registrationState": "unknown"
     }
   ],
   "unverified": [
-    {
-      "id": "rainbow-mwd-garden-design-20261208",
-      "title": "Garden Design Seminar",
-      "organizer": "Rainbow Municipal Water District / Metropolitan Water District",
-      "category": "Gardening / workshop",
-      "startUtc": "2026-12-09T02:00:00Z",
-      "endUtc": "2026-12-09T03:15:00Z",
-      "sourceUrl": "https://www.rainbowmwd.ca.gov/landscape-workshops",
-      "checkedAtUtc": "2026-12-08T22:59:30Z",
-      "platform": "Zoom",
-      "verification": "needs-verification",
-      "route": "unresolved",
-      "warning": "18:00–19:15 PST. Free Zoom seminar requiring advance registration; the list describes programs for Rainbow Water customers. Check eligibility and availability before booking."
-    },
     {
       "id": "essential-wholeness-intentional-circle-20261208",
       "title": "Intentional Living Circle",
@@ -360,20 +380,6 @@
       "verification": "needs-verification",
       "route": "unresolved",
       "warning": "19:00–21:00 MST. Free organizer-listed discussion; the group generally uses Zoom, but the December 8 RSVP/room and whether it is still running were not verified."
-    },
-    {
-      "id": "nami-glendale-family-support-20261208",
-      "title": "NAMI Family Support Group",
-      "organizer": "NAMI Glendale",
-      "category": "Community / support",
-      "startUtc": "2026-12-09T02:00:00Z",
-      "endUtc": "2026-12-09T03:30:00Z",
-      "sourceUrl": "https://namiglac.org/event/nami-family-support-group-tuesdays-virtual/2026-12-08/",
-      "checkedAtUtc": "2026-12-08T22:02:01Z",
-      "platform": "Zoom",
-      "verification": "needs-verification",
-      "route": "unresolved",
-      "warning": "18:00–19:30 PST. Free English-language Zoom support group for family, significant others and friends of people living with a mental health condition; check fit before joining. Organizer publishes access."
     },
     {
       "id": "sfzc-a-zen-christmas-20261209",
@@ -848,6 +854,23 @@
       "route": "unresolved",
       "registrationUrl": "https://www.eversports.de/doc/online-classes/sport/pilates",
       "warning": "08:00 CET / 12:30 IST start. Marketplace lists an online stream from €13. Zoom assumed via Eversports; instructor and exact booking link or availability not verified."
+    },
+    {
+      "id": "nyingma-dagstart-kum-nye-20261209",
+      "title": "Kum Nye Yoga and Morning Meditation",
+      "organizer": "Nyingma Centrum Nederland",
+      "category": "Yoga / meditation",
+      "startUtc": "2026-12-09T07:00:00Z",
+      "endUtc": "2026-12-09T07:30:00Z",
+      "sourceUrl": "https://www.nyingma.nl/events/dagstart/var/ri-60.l-L1/",
+      "checkedAtUtc": "2026-12-09T03:32:42Z",
+      "platform": "Zoom",
+      "costType": "paid",
+      "accessNotes": "08:00–08:30 CET / 12:30–13:00 IST. Zoom group practice. €25/month; free trial applies to the first session of the month, not this occurrence. Exact facilitator and single-session access not verified.",
+      "verification": "needs-verification",
+      "route": "unresolved",
+      "registrationUrl": "https://www.nyingma.nl/dagstart-online/",
+      "warning": "08:00–08:30 CET / 12:30–13:00 IST. Zoom group practice. €25/month; free trial applies to the first session of the month, not this occurrence. Exact facilitator and single-session access not verified."
     },
     {
       "id": "koerpercentrum-pilates-20261209-0700",
@@ -19414,6 +19437,57 @@
       "registrationUrl": "https://www.aes.asn.au/evaluation-learning/professional-learning-events/special-online-event/seminar-evaluation-professionalisation-where-to-from-here-online-9-december-2026",
       "excluded": true,
       "archivedFromRun": "2026-12-09T02:31:43Z"
+    },
+    {
+      "id": "show-your-art-alison-creative-flow-20261208",
+      "title": "The Joy of Getting Lost in Art with Alison DeRiemer",
+      "organizer": "Show Your Art PNW / Happy Time Studio",
+      "category": "Art / workshop",
+      "startUtc": "2026-12-09T02:00:00Z",
+      "endUtc": "2026-12-09T03:30:00Z",
+      "sourceUrl": "https://showyourart.org/event/exploring-creative-flow/",
+      "checkedAtUtc": "2026-12-08T22:30:26Z",
+      "platform": "Zoom",
+      "verification": "verified",
+      "route": "registration",
+      "registrationUrl": "https://forms.gle/sRZzovRHhg7eYizu7",
+      "registrationState": "unknown",
+      "costType": "free",
+      "accessNotes": "18:00–19:30 PST based on the local Pacific Northwest organizer. Woman-led workshop; free RSVP required to get the Zoom link. Form's current availability could not be confirmed.",
+      "excluded": true,
+      "archivedFromRun": "2026-12-09T03:02:37Z"
+    },
+    {
+      "id": "rainbow-mwd-garden-design-20261208",
+      "title": "Garden Design Seminar",
+      "organizer": "Rainbow Municipal Water District / Metropolitan Water District",
+      "category": "Gardening / workshop",
+      "startUtc": "2026-12-09T02:00:00Z",
+      "endUtc": "2026-12-09T03:15:00Z",
+      "sourceUrl": "https://www.rainbowmwd.ca.gov/landscape-workshops",
+      "checkedAtUtc": "2026-12-08T22:59:30Z",
+      "platform": "Zoom",
+      "verification": "needs-verification",
+      "route": "unresolved",
+      "warning": "18:00–19:15 PST. Free Zoom seminar requiring advance registration; the list describes programs for Rainbow Water customers. Check eligibility and availability before booking.",
+      "excluded": true,
+      "archivedFromRun": "2026-12-09T03:02:37Z"
+    },
+    {
+      "id": "nami-glendale-family-support-20261208",
+      "title": "NAMI Family Support Group",
+      "organizer": "NAMI Glendale",
+      "category": "Community / support",
+      "startUtc": "2026-12-09T02:00:00Z",
+      "endUtc": "2026-12-09T03:30:00Z",
+      "sourceUrl": "https://namiglac.org/event/nami-family-support-group-tuesdays-virtual/2026-12-08/",
+      "checkedAtUtc": "2026-12-08T22:02:01Z",
+      "platform": "Zoom",
+      "verification": "needs-verification",
+      "route": "unresolved",
+      "warning": "18:00–19:30 PST. Free English-language Zoom support group for family, significant others and friends of people living with a mental health condition; check fit before joining. Organizer publishes access.",
+      "excluded": true,
+      "archivedFromRun": "2026-12-09T03:02:37Z"
     }
   ]
 }
